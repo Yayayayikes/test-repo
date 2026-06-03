@@ -1,0 +1,7 @@
+{
+  "delegator": "0x0000000000000000000000000000000000000000",
+  "delegatee": "0x0000000000000000000000000000000000000000",
+  "network": "sepolia",
+  "contract": null,
+  "license_key": "dummy-license-key"
+}
