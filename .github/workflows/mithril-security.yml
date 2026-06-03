@@ -1,0 +1,20 @@
+name: Mithril Sign
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  sign:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      # NOTE: Add your build steps here (e.g., npm run build)
+      
+      - uses: mithril-security/mithril-signer@v1
+        with:
+          config-path: mithril-config.json
+          dist-folder: dist
+          callback-url: "http://localhost:8096/api/webhooks/signer"
+          callback-token: "aabdb103-72d5-4696-9d53-113b7871b3d3"
